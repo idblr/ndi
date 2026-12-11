@@ -1,14 +1,14 @@
-## This is the ninth resubmission
+## This is the tenth resubmission
 
 * Actions taken since previous submission:
-  * Updated `expect_silent()` tests to `expect_no_error()` based on issue (#37) raise by [Roger Bivand](https://github.com/rsbivand) which was misleading for reverse dependency checks
+  * Updated `expect_output()` and `expect_silent()` tests to `expect_no_error()` based on issues (#39 & #37) raise by [Roger Bivand](https://github.com/rsbivand) which were failing reverse dependency checks
 
 * The win-builder oldrelease may throw a NOTE that "Author field differs from that derived from Authors@R". The behavior is OK because ORCID has different formatting but same information.
   
 * Some tests and examples for `anthopolos()`, `atkinson()`, `bell()`, `bemanian_beyer()`, `bravo()`, `denton()`, `denton_cuzzort()`, `duncan()`, `duncan_cuzzort()`, `duncan_duncan()`, `gini()`, `hoover()`, `james_taeuber()`, `krieger()`, `lieberson()`, `massey()`, `massey_duncan()`, `messer()`, `powell_wiley()`, `sudano()`, `theil()`, `white()`, and `white_blau()` functions require a Census API key so they are skipped if NULL or not run
 
 ## Test environments
-* local Windows install, R 4.5.3
+* local Windows install, R 4.6.2
 * win-builder, (devel, release, oldrelease)
 * R-CMD-check on GitHub
   * macos-latest (devel)

@@ -1,5 +1,13 @@
 # ndi (development version)
 
+## ndi v0.2.3
+
+### New Features
+* None
+
+### Updates
+* Updated `expect_output()` and `expect_silent()` tests to `expect_no_error()` based on issues (#39 & #37) raise by [Roger Bivand](https://github.com/rsbivand) which were failing reverse dependency checks
+
 ## ndi v0.2.2
 
 ### New Features
