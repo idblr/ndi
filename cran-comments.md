@@ -2,6 +2,7 @@
 
 * Actions taken since previous submission:
   * Updated `expect_output()` and `expect_silent()` tests to `expect_no_error()` based on issues (#39 & #37) raise by [Roger Bivand](https://github.com/rsbivand) which were failing reverse dependency checks
+  * fixed broken links in 'ndi3.Rmd' and 'ndi3.html' for the Gini index description on the U.S. Census Bureau website
 
 * The win-builder oldrelease may throw a NOTE that "Author field differs from that derived from Authors@R". The behavior is OK because ORCID has different formatting but same information.
   

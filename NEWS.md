@@ -7,6 +7,7 @@
 
 ### Updates
 * Updated `expect_output()` and `expect_silent()` tests to `expect_no_error()` based on issues (#39 & #37) raise by [Roger Bivand](https://github.com/rsbivand) which were failing reverse dependency checks
+* fixed broken links in 'ndi3.Rmd' and 'ndi3.html' for the Gini index description on the U.S. Census Bureau website
 
 ## ndi v0.2.2
 
