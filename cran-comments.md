@@ -12,7 +12,6 @@
 * local Windows install, R 4.6.2
 * win-builder, (devel, release, oldrelease)
 * R-CMD-check on GitHub
-  * macos-latest (devel)
   * macos-latest (release)
   * macos-latest (oldrel)
   * windows-latest (devel)
