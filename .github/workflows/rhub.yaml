@@ -67,7 +67,8 @@ jobs:
           MAKEFLAGS: "-j1"
         run: |
           Rscript -e "pak::pkg_install('RcppCore/Rcpp', upgrade = FALSE)"
-          Rscript -e "install.packages('DescTools', type = 'source', repos = 'https://cloud.r-project.org', INSTALL_opts = '--no-staged-install')"
+          Rscript -e "install.packages('mvtnorm', type = 'source', repos = 'https://r-project.org')"
+          Rscript -e "install.packages('DescTools', type = 'source', repos = 'https://r-project.org', INSTALL_opts = '--no-staged-install')"
         shell: bash
         
       - name: Resume remaining dependencies
@@ -114,9 +115,9 @@ jobs:
           PKG_CPPFLAGS: "-Wno-error=implicit-function-declaration -Wno-error=strict-prototypes"
           MAKEFLAGS: "-j1"
         run: |
-          Rscript -e "install.packages('remotes')"
-          Rscript -e "remotes::install_github('RcppCore/Rcpp', upgrade = 'never', auth_token = Sys.getenv('GITHUB_PAT'))"
-          Rscript -e "install.packages('DescTools', type = 'source', repos = 'https://cloud.r-project.org', INSTALL_opts = '--no-staged-install')"
+          Rscript -e "pak::pkg_install('RcppCore/Rcpp', upgrade = FALSE)"
+          Rscript -e "install.packages('mvtnorm', type = 'source', repos = 'https://r-project.org')"
+          Rscript -e "install.packages('DescTools', type = 'source', repos = 'https://r-project.org', INSTALL_opts = '--no-staged-install')"
         shell: bash
         
       - name: Resume remaining dependencies
