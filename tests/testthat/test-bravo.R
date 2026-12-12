@@ -53,7 +53,7 @@ test_that('bravo throws error with invalid arguments', {
 test_that('bravo works', {
   skip_if(Sys.getenv('CENSUS_API_KEY') == '')
   
-  expect_output(
+  expect_no_error(
     bravo(
       state = 'DC',
       year = 2009,

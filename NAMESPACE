@@ -30,36 +30,48 @@ importFrom(Hmisc,wtd.quantile)
 importFrom(MASS,ginv)
 importFrom(Matrix,sparseMatrix)
 importFrom(car,logit)
-importFrom(psych,alpha)
-importFrom(psych,principal)
-importFrom(sf,st_centroid)
-importFrom(sf,st_distance)
-importFrom(sf,st_drop_geometry)
-importFrom(sf,st_geometry)
-importFrom(sf,st_intersects)
-importFrom(sf,st_transform)
-importFrom(sf,st_within)
-importFrom(stats,complete.cases)
-importFrom(stats,cor)
-importFrom(stats,cov2cor)
-importFrom(stats,loadings)
-importFrom(stats,median)
-importFrom(stats,na.omit)
-importFrom(stats,promax)
-importFrom(stats,quantile)
-importFrom(stats,sd)
-importFrom(stats,setNames)
+importFrom(psych,
+  alpha,
+  principal
+)
+importFrom(sf,
+  st_centroid,
+  st_distance,
+  st_drop_geometry,
+  st_geometry,
+  st_intersects,
+  st_transform,
+  st_within
+)
+importFrom(stats,
+  complete.cases,
+  cor,
+  cov2cor,
+  loadings,
+  median,
+  na.omit,
+  promax,
+  quantile,
+  sd,
+  setNames
+)
 importFrom(stringr,str_trim)
 importFrom(tidycensus,get_acs)
-importFrom(tidyr,pivot_longer)
-importFrom(tidyr,separate)
-importFrom(tigris,combined_statistical_areas)
-importFrom(tigris,core_based_statistical_areas)
-importFrom(tigris,counties)
-importFrom(tigris,metro_divisions)
-importFrom(tigris,places)
-importFrom(tigris,states)
-importFrom(tigris,tracts)
-importFrom(units,drop_units)
-importFrom(units,set_units)
+importFrom(tidyr,
+  pivot_longer,
+  separate
+)
+importFrom(tigris,
+  combined_statistical_areas,
+  core_based_statistical_areas,
+  counties,
+  metro_divisions,
+  places,
+  states,
+  tracts
+)
+importFrom(units,
+  drop_units,
+  set_units
+)
 importFrom(utils,stack)
